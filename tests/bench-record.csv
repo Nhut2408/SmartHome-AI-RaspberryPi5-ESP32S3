@@ -1,0 +1,9 @@
+id,test,board_revision,firmware_revision,test_conditions,instrument,expected,observed,unit,trials,result,evidence_file,notes
+B01,Power and boot,,,,,,,,,NOT RUN,,
+B02,UART integrity,,,,,,,,,NOT RUN,,
+B03,DHT11 and RD-04,,,,,,,,,NOT RUN,,
+B04,Lamp and fan PWM,,,,,,,,,NOT RUN,,
+B05,Audio thresholds,,,,,,,,,NOT RUN,,
+B06,JPEG capture,,,,,,,,,NOT RUN,,
+B07,Panasonic IR and I2S,,,,,,,,,NOT RUN,,
+B08,Duplicate ID and reconnection,,,,,,,,,NOT RUN,,

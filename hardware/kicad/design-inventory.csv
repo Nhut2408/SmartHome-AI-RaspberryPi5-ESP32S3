@@ -1,0 +1,34 @@
+Reference,Symbol,Schematic value,Assigned footprint,Board footprint,Board pads,Review status
+Buck1,buck:Buck,,Buck:Buck,Buck:Buck,4,Present in both
+C1,Device:C,100nF,,,,Schematic only
+C2,Device:C_Small_US,470 uF,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,Schematic only
+C3,Device:C,104,,,,Schematic only
+C4,Device:C,104,,,,Schematic only
+C5,Device:C_Small_US,470 uF,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,Schematic only
+IE1,IR:IR,,IR-IE:IR-IE,IR-IE:IR-IE,4,Present in both
+IR1,IE:IR,,IR-IE:IR-IE,,,Schematic only
+J1,Connector:Conn_01x20_Pin,RIGHT,Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical,20,Present in both
+J10,Connector:Conn_01x01_Pin,Pin1_Button,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,1,Present in both
+J11,Connector:Conn_01x01_Pin,Pin02_Button,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,1,Present in both
+J2,Connector:Conn_01x20_Pin,LEFT,Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical,20,Present in both
+J3,Connector:Conn_01x03_Pin,Conn_01x03_Pin,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,3,Present in both
+J4,Connector:Conn_01x03_Pin,Conn_01x03_Pin,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,3,Present in both
+J5,Connector:Conn_01x02_Pin,Conn_01x02_Pin,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2,Present in both
+J6,Connector:Conn_01x02_Pin,Conn_01x02_Pin,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2,Present in both
+J7,Connector:Conn_01x01_Pin,PIN Móc dây,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,1,Present in both
+J8,Connector:Conn_01x01_Pin,PIN Móc dây,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,1,Present in both
+J9,Connector:Conn_01x01_Pin,PIN Móc dây,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical,1,Present in both
+R1,Device:R,10K,,,,Schematic only
+R2,Device:R,10K,,,,Schematic only
+R3,Device:R,10k,,,,Schematic only
+R4,Device:R,10k,,,,Schematic only
+R5,Device:R,10K,,,,Schematic only
+RD-04,RD-04:RD-04,,RD-04:RD-04,RD-04:RD-04,6,Present in both
+SW1,Switch:SW_Push,SW_Push,,,,Schematic only
+U1,Espressif:ESP32-S3-DevKitC,ESP32-S3-DevKitC,Espressif:ESP32-S3-DevKitC,Espressif:ESP32-S3-DevKitC,44,Present in both
+U2,Audio:MAX98357A,MAX98357A,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,7,Present in both
+U3,Driver_Display:CR2013-MI2120,CR2013-MI2120,TFT:TFT,TFT:TFT,14,Present in both
+U4,Sensor:DHT11,DHT11,Sensor:Aosong_DHT11_5.5x12.0_P2.54mm,Sensor:Aosong_DHT11_5.5x12.0_P2.54mm,4,Present in both
+U6,New_Library_0:MODULE_MOFET_LR7843,,MOSFET:MOSFET LR7843,MOSFET:MOSFET LR7843,2,Present in both
+U7,New_Library_0:MODULE_MOFET_LR7843,,MOSFET:MOSFET LR7843,MOSFET:MOSFET LR7843,2,Present in both
+U8,MODULE_W5500:MODULE_W5500,,W5500:W5500,W5500:W5500,12,Present in both

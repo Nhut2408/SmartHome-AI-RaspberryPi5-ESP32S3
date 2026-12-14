@@ -1,0 +1,7 @@
+# Python imports for the full runtime. The export had no pinned environment.
+numpy
+opencv-python
+faster-whisper
+ultralytics
+onnxruntime
+paho-mqtt>=2,<3

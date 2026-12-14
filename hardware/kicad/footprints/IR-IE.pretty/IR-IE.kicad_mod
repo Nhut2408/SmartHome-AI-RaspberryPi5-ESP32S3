@@ -1,0 +1,118 @@
+(footprint "IR-IE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 6 -19.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ba504883-dce0-4809-b680-36ef8390ee78")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Grove_IR_Emitter"
+		(at 6 -18 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0caf8bdf-c694-46c6-ab07-e959e47c9e4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "062bd409-9ecd-46a6-97b4-ee66a5b0cfea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44e391a8-36d0-41b2-8bc9-7678cb5a28bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5 -13)
+		(end 15 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "377aa8be-25dd-4136-aec6-143e46aed6e4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 6 -16.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "158ac7c8-6da0-4762-ae01-c3f2f83bc857")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -6)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "7a355b22-4f5b-483f-b506-8676908d8fdf")
+	)
+	(pad "2" thru_hole roundrect
+		(at 0 -4)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "016e5555-4023-46b1-a779-e354780ddf02")
+	)
+	(pad "3" thru_hole roundrect
+		(at 0 -2)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "056f7376-e596-4ac6-840f-94380d828649")
+	)
+	(pad "4" thru_hole roundrect
+		(at 0 0)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "89b41859-c1d4-499d-8073-4cf4ae518531")
+	)
+	(embedded_fonts no)
+)

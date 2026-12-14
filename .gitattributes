@@ -1,0 +1,17 @@
+# Preserve checked-in source bytes on Windows and Linux.
+*.py -text
+*.ino -text
+*.h -text
+*.cpp -text
+*.c -text
+*.inc -text
+*.png binary
+*.md text eol=lf
+*.svg text eol=lf
+firmware/ESP32_S3_Sensor_Stream/src/gui/generated/** linguist-generated=true
+
+*.jpg binary
+*.step -text
+*.kicad_* -text
+*.kicad_mod linguist-generated=true
+*.kicad_sym linguist-generated=true
